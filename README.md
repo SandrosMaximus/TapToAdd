@@ -43,3 +43,7 @@ Run the grab gesture tests from the repository folder in PowerShell 7.
 Add-Type -Path (Resolve-Path src/TapGesture.cs, tests/GestureTests.cs).Path
 [GestureTests]::Run()
 ```
+
+## Credits
+
+This plugin was created with the help of GPT-6.2 Sol.
